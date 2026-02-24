@@ -18,3 +18,7 @@ Pressure sensor BOM:
 
 ![Connection with reducing adapter](https://github.com/banoz/banoz.github.io/blob/main/repository/img/CRM3007L/wiki/Pressure-sensor/p1.png)
 ![Transducer mounted by a self-tapping screw to the sub-plate](https://github.com/banoz/banoz.github.io/blob/main/repository/img/CRM3007L/wiki/Pressure-sensor/p2.png)
+
+***
+
+<img width="653" height="469" alt="crm3007_ads" src="https://github.com/user-attachments/assets/dc042a62-be40-40bd-ac8c-8ec1d62e26c0" />
