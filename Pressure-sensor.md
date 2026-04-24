@@ -21,4 +21,10 @@ Pressure sensor BOM:
 
 ***
 
+## Alternative location of the sensor
+
+<img width="1255" height="928" alt="Alternative location of the sensor" src="https://github.com/user-attachments/assets/2a94d82c-3aaa-4201-bc46-566e95c3eac2" />
+
+***
+
 <img width="653" height="469" alt="crm3007_ads" src="https://github.com/user-attachments/assets/dc042a62-be40-40bd-ac8c-8ec1d62e26c0" />
